@@ -17,20 +17,20 @@ enriched-text, and HTML bodies; and inline and attached files.
 
 - [Installation](#installation)
 - [Quick Start](#quick-start)
-    - [Parse an Email](#parse-an-email)
-    - [Parse Email Headers](#parse-email-headers)
+  - [Parse an Email](#parse-an-email)
+  - [Parse Email Headers](#parse-email-headers)
 - [Parser Options](#parser-options)
-    - [The Email Parser](#the-email-parser)
-    - [Skip Email Parts](#skip-email-parts)
-    - [Customize Header Parsers](#customize-header-parsers)
-    - [Customize Parsers for Extra Headers](#customize-parsers-for-extra-headers)
+  - [The Email Parser](#the-email-parser)
+  - [Skip Email Parts](#skip-email-parts)
+  - [Customize Header Parsers](#customize-header-parsers)
+  - [Customize Parsers for Extra Headers](#customize-parsers-for-extra-headers)
 
 ### Installation
 
 Install Letters with this command:
 
 ```sh
-go get github.com/go-letters/letters@v0.3.1
+go get github.com/go-letters/letters@v0.4.0
 ```
 
 ### Quick Start
@@ -500,4 +500,4 @@ public API, including struct fields, may still change.
 Letters follows [Go’s Release Policy](https://go.dev/doc/devel/release#policy).
 Each Letters release supports at least the two most recent major Go releases.
 
-Letters v0.3.1 supports Go 1.25 and Go 1.26.
+Letters v0.4.0 supports Go 1.25 and Go 1.26.
